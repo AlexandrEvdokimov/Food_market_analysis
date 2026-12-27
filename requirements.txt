@@ -1,0 +1,6 @@
+pandas==2.4.6
+numpy==2.4.6
+seaborn==0.13.2
+matplotlib==3.11.2
+phik==0.12.5
+jupyter>=1.0
